@@ -1,0 +1,151 @@
+{
+ "saison": 2026,
+ "spieltag": 13,
+ "erstellt": "2026-12-05T22:38+00:00",
+ "spiele": [
+  {
+   "match_id": 83269,
+   "heim": "HSV",
+   "gast": "S04",
+   "tipp": [
+    1,
+    0
+   ],
+   "p": [
+    0.575,
+    0.257,
+    0.168
+   ],
+   "quoten": null,
+   "quoten_seit": null
+  },
+  {
+   "match_id": 83264,
+   "heim": "Dortmund",
+   "gast": "Augsburg",
+   "tipp": [
+    2,
+    1
+   ],
+   "p": [
+    0.605,
+    0.218,
+    0.177
+   ],
+   "quoten": null,
+   "quoten_seit": null
+  },
+  {
+   "match_id": 83265,
+   "heim": "Stuttgart",
+   "gast": "Union Berlin",
+   "tipp": [
+    2,
+    0
+   ],
+   "p": [
+    0.714,
+    0.173,
+    0.113
+   ],
+   "quoten": null,
+   "quoten_seit": null
+  },
+  {
+   "match_id": 83270,
+   "heim": "Köln",
+   "gast": "Leipzig",
+   "tipp": [
+    1,
+    2
+   ],
+   "p": [
+    0.319,
+    0.235,
+    0.445
+   ],
+   "quoten": null,
+   "quoten_seit": null
+  },
+  {
+   "match_id": 83272,
+   "heim": "Paderborn",
+   "gast": "Elversberg",
+   "tipp": [
+    2,
+    1
+   ],
+   "p": [
+    0.584,
+    0.219,
+    0.197
+   ],
+   "quoten": null,
+   "quoten_seit": null
+  },
+  {
+   "match_id": 83268,
+   "heim": "Gladbach",
+   "gast": "Frankfurt",
+   "tipp": [
+    2,
+    1
+   ],
+   "p": [
+    0.41,
+    0.236,
+    0.354
+   ],
+   "quoten": null,
+   "quoten_seit": null
+  },
+  {
+   "match_id": 83267,
+   "heim": "Mainz",
+   "gast": "Freiburg",
+   "tipp": [
+    2,
+    1
+   ],
+   "p": [
+    0.419,
+    0.248,
+    0.333
+   ],
+   "quoten": null,
+   "quoten_seit": null
+  },
+  {
+   "match_id": 83266,
+   "heim": "Hoffenheim",
+   "gast": "Bayern",
+   "tipp": [
+    1,
+    2
+   ],
+   "p": [
+    0.193,
+    0.196,
+    0.611
+   ],
+   "quoten": null,
+   "quoten_seit": null
+  },
+  {
+   "match_id": 83271,
+   "heim": "Bremen",
+   "gast": "Leverkusen",
+   "tipp": [
+    1,
+    2
+   ],
+   "p": [
+    0.374,
+    0.233,
+    0.393
+   ],
+   "quoten": null,
+   "quoten_seit": null
+  }
+ ]
+}
