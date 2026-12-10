@@ -1,7 +1,7 @@
 {
  "saison": 2026,
  "spieltag": 13,
- "erstellt": "2026-12-10T06:09+00:00",
+ "erstellt": "2026-12-10T20:40+00:00",
  "spiele": [
   {
    "match_id": 83269,
@@ -126,7 +126,7 @@
    "p": [
     0.196,
     0.198,
-    0.607
+    0.606
    ],
    "quoten": null,
    "quoten_seit": null
@@ -142,7 +142,7 @@
    "p": [
     0.377,
     0.233,
-    0.39
+    0.389
    ],
    "quoten": null,
    "quoten_seit": null
